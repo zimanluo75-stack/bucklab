@@ -1,0 +1,4 @@
+vin_v,duty,l_h,c_f,fs_hz,r_ohm,mode,critical_load_ohm,critical_inductance_h,conduction_parameter,output_voltage_v,voltage_gain,output_current_a,inductor_current_min_a,inductor_current_peak_a,inductor_ripple_pp_a,diode_fraction,idle_fraction,capacitor_ripple_pp_v,ripple_ratio,small_ripple_caution
+24.0,0.5,5e-05,0.0001,100000.0,10.0,CCM,20.0,2.5e-05,1.0,12.0,0.5,1.2,0.6,1.7999999999999998,1.2,0.5,0.0,0.015,0.00125,False
+24.0,0.5,5e-05,0.0001,100000.0,20.0,BOUNDARY,20.0,5e-05,0.5,12.0,0.5,0.6,0.0,1.2,1.2,0.5,0.0,0.015,0.00125,False
+24.0,0.5,5e-05,0.0001,100000.0,40.0,DCM,20.0,0.0001,0.25,14.832815729997474,0.6180339887498948,0.3708203932499369,0.0,0.9167184270002523,0.9167184270002523,0.3090169943749474,0.19098300562505255,0.013149666782805795,0.0008865253248048025,False
